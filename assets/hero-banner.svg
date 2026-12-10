@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
+<title id="t">VENKATESH R - Aspiring Software Developer</title>
+<desc id="d">Animated banner with circuit lines and a neural network. B.Tech IT student focused on AI, computer vision and Python.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset="0.6" stop-color="#0a1030"/><stop offset="1" stop-color="#1a0f3d"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<radialGradient id="glow" cx="0.78" cy="0.5" r="0.5"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+<style>
+.tr{stroke:#22d3ee;stroke-width:1.4;fill:none;stroke-dasharray:14 240;stroke-linecap:round;animation:flow 7s linear infinite}
+.tr.b{stroke:#8b5cf6;animation-duration:9s;animation-delay:-3s}
+.tr.c{animation-duration:11s;animation-delay:-6s}
+@keyframes flow{from{stroke-dashoffset:254}to{stroke-dashoffset:0}}
+.nd{animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.ln{stroke:#3b82f6;stroke-opacity:.28;stroke-width:1}
+.sig{stroke:#22d3ee;stroke-width:1.6;stroke-dasharray:6 120;animation:flow2 3.6s linear infinite;fill:none;stroke-linecap:round}
+@keyframes flow2{from{stroke-dashoffset:126}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.tr,.sig,.nd{animation:none}}
+</style>
+</defs>
+<rect width="1000" height="300" fill="url(#bg)"/>
+<rect width="1000" height="300" fill="url(#glow)"/>
+
+<line x1="0" y1="0" x2="0" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="50" y1="0" x2="50" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="100" y1="0" x2="100" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="150" y1="0" x2="150" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="200" y1="0" x2="200" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="250" y1="0" x2="250" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="300" y1="0" x2="300" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="350" y1="0" x2="350" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="400" y1="0" x2="400" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="450" y1="0" x2="450" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="500" y1="0" x2="500" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="550" y1="0" x2="550" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="600" y1="0" x2="600" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="650" y1="0" x2="650" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="700" y1="0" x2="700" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="750" y1="0" x2="750" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="800" y1="0" x2="800" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="850" y1="0" x2="850" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="900" y1="0" x2="900" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="950" y1="0" x2="950" y2="300" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="0" y1="0" x2="1000" y2="0" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="0" y1="50" x2="1000" y2="50" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="0" y1="100" x2="1000" y2="100" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="0" y1="150" x2="1000" y2="150" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="0" y1="200" x2="1000" y2="200" stroke="#1e2a5a" stroke-opacity=".35"/>
+<line x1="0" y1="250" x2="1000" y2="250" stroke="#1e2a5a" stroke-opacity=".35"/>
+<path d="M0 60 H120 L150 90 H330 L360 60 H520" stroke="#2a3b8f" stroke-opacity=".55" stroke-width="1.2" fill="none"/>
+<path d="M0 240 H90 L120 210 H260 L290 240 H460" stroke="#2a3b8f" stroke-opacity=".55" stroke-width="1.2" fill="none"/>
+<path d="M40 150 H200 L230 120 H400" stroke="#2a3b8f" stroke-opacity=".55" stroke-width="1.2" fill="none"/>
+<path d="M520 20 H640 L670 50 H780" stroke="#2a3b8f" stroke-opacity=".55" stroke-width="1.2" fill="none"/>
+<path d="M480 280 H600 L630 250 H760" stroke="#2a3b8f" stroke-opacity=".55" stroke-width="1.2" fill="none"/>
+<path class="tr" d="M0 60 H120 L150 90 H330 L360 60 H520" pathLength="254"/>
+<path class="tr b" d="M0 240 H90 L120 210 H260 L290 240 H460" pathLength="254"/>
+<path class="tr c" d="M40 150 H200 L230 120 H400" pathLength="254"/>
+<path class="tr b" d="M520 20 H640 L670 50 H780" pathLength="254"/>
+<path class="tr" d="M480 280 H600 L630 250 H760" pathLength="254"/>
+<circle cx="120" cy="60" r="2.6" fill="#22d3ee" class="nd"/>
+<circle cx="330" cy="90" r="2.6" fill="#22d3ee" class="nd"/>
+<circle cx="90" cy="240" r="2.6" fill="#22d3ee" class="nd"/>
+<circle cx="260" cy="210" r="2.6" fill="#22d3ee" class="nd"/>
+<circle cx="200" cy="150" r="2.6" fill="#22d3ee" class="nd"/>
+<circle cx="640" cy="20" r="2.6" fill="#22d3ee" class="nd"/>
+<circle cx="600" cy="280" r="2.6" fill="#22d3ee" class="nd"/>
+<line class="ln" x1="700" y1="95" x2="790" y2="70"/>
+<line class="ln" x1="700" y1="95" x2="790" y2="125"/>
+<line class="ln" x1="700" y1="95" x2="790" y2="180"/>
+<line class="ln" x1="700" y1="95" x2="790" y2="235"/>
+<line class="ln" x1="700" y1="150" x2="790" y2="70"/>
+<line class="ln" x1="700" y1="150" x2="790" y2="125"/>
+<line class="ln" x1="700" y1="150" x2="790" y2="180"/>
+<line class="ln" x1="700" y1="150" x2="790" y2="235"/>
+<line class="ln" x1="700" y1="205" x2="790" y2="70"/>
+<line class="ln" x1="700" y1="205" x2="790" y2="125"/>
+<line class="ln" x1="700" y1="205" x2="790" y2="180"/>
+<line class="ln" x1="700" y1="205" x2="790" y2="235"/>
+<line class="ln" x1="790" y1="70" x2="880" y2="95"/>
+<line class="ln" x1="790" y1="70" x2="880" y2="150"/>
+<line class="ln" x1="790" y1="70" x2="880" y2="205"/>
+<line class="ln" x1="790" y1="125" x2="880" y2="95"/>
+<line class="ln" x1="790" y1="125" x2="880" y2="150"/>
+<line class="ln" x1="790" y1="125" x2="880" y2="205"/>
+<line class="ln" x1="790" y1="180" x2="880" y2="95"/>
+<line class="ln" x1="790" y1="180" x2="880" y2="150"/>
+<line class="ln" x1="790" y1="180" x2="880" y2="205"/>
+<line class="ln" x1="790" y1="235" x2="880" y2="95"/>
+<line class="ln" x1="790" y1="235" x2="880" y2="150"/>
+<line class="ln" x1="790" y1="235" x2="880" y2="205"/>
+<line class="ln" x1="880" y1="95" x2="960" y2="150"/>
+<line class="ln" x1="880" y1="150" x2="960" y2="150"/>
+<line class="ln" x1="880" y1="205" x2="960" y2="150"/>
+<line class="sig" x1="700" y1="150" x2="790" y2="125" pathLength="126" style="animation-delay:-0.0s"/>
+<line class="sig" x1="790" y1="125" x2="880" y2="150" pathLength="126" style="animation-delay:-0.6s"/>
+<line class="sig" x1="880" y1="150" x2="960" y2="150" pathLength="126" style="animation-delay:-1.2s"/>
+<line class="sig" x1="700" y1="95" x2="790" y2="180" pathLength="126" style="animation-delay:-1.8s"/>
+<line class="sig" x1="790" y1="180" x2="880" y2="205" pathLength="126" style="animation-delay:-2.4s"/>
+<line class="sig" x1="790" y1="70" x2="880" y2="95" pathLength="126" style="animation-delay:-3.0s"/>
+<circle cx="700" cy="95" r="9" fill="#22d3ee" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-0.00s" cx="700" cy="95" r="5.5" fill="#0a1030" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="700" cy="150" r="9" fill="#22d3ee" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-0.45s" cx="700" cy="150" r="5.5" fill="#0a1030" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="700" cy="205" r="9" fill="#22d3ee" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-0.90s" cx="700" cy="205" r="5.5" fill="#0a1030" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="790" cy="70" r="9" fill="#3b82f6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-1.35s" cx="790" cy="70" r="5.5" fill="#0a1030" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="790" cy="125" r="9" fill="#3b82f6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-1.80s" cx="790" cy="125" r="5.5" fill="#0a1030" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="790" cy="180" r="9" fill="#3b82f6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-2.25s" cx="790" cy="180" r="5.5" fill="#0a1030" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="790" cy="235" r="9" fill="#3b82f6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-2.70s" cx="790" cy="235" r="5.5" fill="#0a1030" stroke="#3b82f6" stroke-width="2"/>
+<circle cx="880" cy="95" r="9" fill="#8b5cf6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-2.70s" cx="880" cy="95" r="5.5" fill="#0a1030" stroke="#8b5cf6" stroke-width="2"/>
+<circle cx="880" cy="150" r="9" fill="#8b5cf6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-3.15s" cx="880" cy="150" r="5.5" fill="#0a1030" stroke="#8b5cf6" stroke-width="2"/>
+<circle cx="880" cy="205" r="9" fill="#8b5cf6" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-3.60s" cx="880" cy="205" r="5.5" fill="#0a1030" stroke="#8b5cf6" stroke-width="2"/>
+<circle cx="960" cy="150" r="9" fill="#22d3ee" opacity=".18" filter="url(#blur)"/>
+<circle class="nd" style="animation-delay:-4.05s" cx="960" cy="150" r="5.5" fill="#0a1030" stroke="#22d3ee" stroke-width="2"/>
+
+<text x="56" y="132" font-family="'Consolas','SFMono-Regular','Courier New',monospace" font-size="16" fill="#22d3ee" opacity=".9">&lt;hello_world /&gt;</text>
+<text x="52" y="198" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="74" letter-spacing="1" fill="url(#ac)">VENKATESH R</text>
+<text x="56" y="236" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" fill="#cbd5e1">Aspiring Software Developer  |  AI &amp; Computer Vision</text>
+<rect x="56" y="252" width="150" height="3" rx="1.5" fill="url(#ac)"><animate attributeName="width" values="40;260;40" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1"/></rect>
+</svg>
